@@ -2006,6 +2006,11 @@ body.gift-locked{overflow:hidden;-webkit-overflow-scrolling:auto;overscroll-beha
   .scroll-arrow{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 70px)!important}
   footer{padding-bottom:110px!important}
 }
+/* Nombres en serif legible (nunca script) */
+.footer-names{font-family:var(--display)!important;font-style:italic;font-weight:500;font-size:clamp(42px,11vw,72px)!important;line-height:1.15!important}
+.nc-couple-display{line-height:1.15!important}
+#rsvp-name-display{font-family:var(--display)!important;font-style:italic;font-weight:500}
+.scroll-arrow.ya-scroll{opacity:0!important}
 @media(prefers-reduced-motion:reduce){
   .hero-bg,.cer-block,.loc-pin svg,.loc-pin::after,.dc-fig img,.rsvp-btn,.cd-num.cd-glow{animation:none!important}
   .fm-sheet,.fm-sheet.open,.fm-list a{transition-duration:.01s!important}
@@ -2514,7 +2519,7 @@ body.gift-locked{overflow:hidden;-webkit-overflow-scrolling:auto;overscroll-beha
           <h2 class="rsvp-title">Tu presencia <em>lo</em> es todo</h2>
           <p class="rsvp-text">Eres muy importante para nosotros, hemos reservado lugares en tu honor. Entendemos si no puedes acompañarnos, pero sí requerimos tu confirmación antes de <strong>la fecha límite (por confirmar)</strong>.</p>
 
-          <p id="rsvp-name-display" style="display:none;font-family:'Pinyon Script',cursive;font-size:clamp(30px,7vw,44px);color:var(--gold-deep);line-height:1.2;margin:18px auto 4px;"></p>
+          <p id="rsvp-name-display" style="display:none;font-family:'Playfair Display',serif;font-size:clamp(30px,7vw,44px);color:var(--gold-deep);line-height:1.2;margin:18px auto 4px;"></p>
 
           <div class="rsvp-divider">
             <svg class="rsvp-divider-heart" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg>
@@ -3914,6 +3919,10 @@ gsap.fromTo('.estac .parking-inner > *',{opacity:0,y:18},{opacity:1,y:0,duration
     var sh = document.createElement('span'); sh.className = 'env-sheen'; sh.setAttribute('aria-hidden', 'true'); envBody.appendChild(sh);
     ScrollTrigger.create({ trigger: envBody, start: 'top 80%', once: true, onEnter: function(){ sh.classList.add('run'); } });
   }
+
+  /* La flecha "Scroll" solo al inicio: después estorba con el menú */
+  var sa = document.getElementById('scroll-arrow');
+  if (sa) window.addEventListener('scroll', function(){ sa.classList.toggle('ya-scroll', window.scrollY > 300); }, {passive:true});
 
   if (RM || !window.gsap) return;
 
