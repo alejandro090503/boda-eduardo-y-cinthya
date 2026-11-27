@@ -2019,20 +2019,34 @@ body.gift-locked{overflow:hidden;-webkit-overflow-scrolling:auto;overscroll-beha
 /* ════════ CAPA PREMIUM: cáusticas de vitral · Lamp · Text Reveal ════════ */
 .ec-causticas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;mix-blend-mode:screen;opacity:.85;
   -webkit-mask-image:radial-gradient(75% 60% at 50% 42%,#000 25%,transparent 82%);mask-image:radial-gradient(75% 60% at 50% 42%,#000 25%,transparent 82%)}
-.ec-lamp{position:relative;height:0;--w:96px;pointer-events:none}
-.hero.lamp-on .ec-lamp{--w:min(360px,90vw)}
-.ec-lamp i{position:absolute;left:50%;transform:translateX(-50%);display:block;transition:width 1.8s cubic-bezier(.2,.8,.2,1),opacity 1.8s ease}
-.ec-halo{top:-78px;width:calc(var(--w) * .9);height:140px;border-radius:50%;
-  background:radial-gradient(closest-side,rgba(243,222,176,.5),rgba(201,166,100,0));filter:blur(18px);opacity:.35}
-.ec-cone{top:-8px;width:var(--w);height:min(300px,40vh);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);
-  background:linear-gradient(180deg,rgba(243,222,176,.5),rgba(201,166,100,.16) 55%,rgba(201,166,100,0) 92%);filter:blur(6px);opacity:.15}
-.ec-bar{top:-8px;height:2px;width:calc(var(--w) * .55);border-radius:2px;background:#FFF3D6;opacity:.5;
-  box-shadow:0 0 14px 3px rgba(243,222,176,.85),0 0 40px 10px rgba(201,166,100,.4)}
-.hero.lamp-on .ec-cone,.hero.lamp-on .ec-halo,.hero.lamp-on .ec-bar{opacity:1}
-.tr-w{opacity:.2;transition:opacity .35s ease}
-.tr-w.on{opacity:1}
-.tr-w.gold{color:#E8CC95}
-@media(prefers-reduced-motion:reduce){.ec-lamp i{transition:none}.tr-w{opacity:1!important;transition:none}}
+
+/* Polvo de estrellas bajo los nombres (21st · 29) */
+.ec-horizonte{position:relative;height:30px;margin:4px auto 6px;width:min(78%,420px);pointer-events:none}
+.ec-hline{position:absolute;left:0;right:0;top:8px;height:1.5px;display:block;
+  background:linear-gradient(90deg,transparent,var(--gold) 22%,#FFF3DA 50%,var(--gold) 78%,transparent);box-shadow:0 0 18px 3px rgba(232,204,149,.5)}
+.ec-hline::after{content:"";position:absolute;left:35%;right:35%;top:-3px;height:7px;background:radial-gradient(closest-side,#FFF6E2,transparent);filter:blur(3px)}
+.ec-dust{position:absolute;left:-12%;width:124%;top:9px;height:120px;
+  -webkit-mask-image:radial-gradient(62% 90% at 50% 0%,#000 25%,transparent 100%);mask-image:radial-gradient(62% 90% at 50% 0%,#000 25%,transparent 100%)}
+
+/* Galería en diagonal premium (21st · 31) en vino y oro */
+.ec-diag{height:300vh;position:relative;background:#2A0C12}
+.ec-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1100px}
+.ec-rig{position:absolute;left:50%;top:50%;width:1100px;margin-left:-550px;transform-style:preserve-3d;display:grid;gap:14px}
+.ec-rw{display:flex;gap:14px}
+.ec-c{flex:none;width:230px;aspect-ratio:3/4;position:relative;border-radius:3px;overflow:hidden;background:#3A1219;box-shadow:0 26px 40px -22px rgba(0,0,0,.85)}
+.ec-rw.w .ec-c{aspect-ratio:4/3;width:280px}
+.ec-c img{width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.ec-c::before{content:"";position:absolute;inset:7px;border:1px solid rgba(232,204,149,.5);z-index:2;pointer-events:none}
+.ec-c::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(115deg,transparent 35%,rgba(255,240,214,.28) 48%,transparent 60%) 0 0/300% 100% no-repeat;
+  background-position:var(--sw,140%) 0;mix-blend-mode:screen}
+.ec-c .ec-dim{position:absolute;inset:0;z-index:3;background:#2A0C12;pointer-events:none}
+.ec-fog{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(85% 65% at 50% 50%,transparent 40%,rgba(42,12,18,.88) 100%)}
+.ec-grain{position:absolute;inset:-50%;z-index:5;pointer-events:none;opacity:.08;background-image:var(--ec-grain);animation:ecGr .9s steps(4) infinite}
+@keyframes ecGr{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-2%,-4%)}100%{transform:translate(0,0)}}
+.ec-ttl{position:absolute;left:0;right:0;top:9%;z-index:6;text-align:center;padding:0 24px}
+.ec-ttl h3{font-family:var(--display);font-weight:500;font-size:clamp(30px,8.5vw,44px);line-height:1.12;margin:10px auto 0;max-width:12em}
+.ec-oro{background:linear-gradient(176deg,#FFF8EA 6%,#F3E2C0 30%,var(--gold-soft) 55%,var(--gold) 78%,#F3E2C0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold-soft)}
+@media(prefers-reduced-motion:reduce){.ec-grain{animation:none}}
 </style>
 </head>
 <body>
@@ -2122,12 +2136,12 @@ body.gift-locked{overflow:hidden;-webkit-overflow-scrolling:auto;overscroll-beha
         </g>
       </svg>
       <div class="hero-eyebrow" data-anim="hero-eyebrow">Nos casamos</div>
-      <div class="ec-lamp" aria-hidden="true"><i class="ec-halo"></i><i class="ec-cone"></i><i class="ec-bar"></i></div>
       <h1 class="hero-name">
         <span class="hero-name-p" data-split="Eduardo"></span>
         <span class="hero-and">&amp;</span>
         <span class="hero-name-l" data-split="Cinthya"></span>
       </h1>
+      <div class="ec-horizonte" aria-hidden="true"><i class="ec-hline"></i><canvas class="ec-dust"></canvas></div>
       <div class="hero-place" data-anim="hero-place">16 · Octubre · 2027</div>
     </div>
   </section>
@@ -2354,36 +2368,21 @@ body.gift-locked{overflow:hidden;-webkit-overflow-scrolling:auto;overscroll-beha
     </div>
   </section>
 
-  <!-- DIVIDER: paper → surface -->
-  <div class="seam" style="--from:var(--paper);--to:var(--surface)" aria-hidden="true"></div>
+  <!-- DIVIDER: paper → galería -->
+  <div class="seam" style="--from:var(--paper);--to:#2A0C12" aria-hidden="true"></div>
 
-  <!-- GALLERY â€" RUEDA DE LA FORTUNA -->
-  <section class="section-surface gallery" id="galeria">
-    <div class="container gallery-head">
-      <div class="eyebrow">Momentos</div>
-      <h2>Del camino <em>que</em> nos trajo aquí</h2>
-      <div class="gallery-sub">rueda de recuerdos</div>
+  <!-- GALERÍA EN DIAGONAL PREMIUM (21st · 31) -->
+  <!-- PENDIENTE: fotos del cliente (las actuales son placeholder de la plantilla) -->
+  <section class="ec-diag" id="galeria" aria-label="Galería de fotos">
+    <div class="ec-st">
+      <div class="ec-rig" id="ecRig" data-fotos="foto1,foto2,foto3,foto4,foto5,foto6,foto7,foto8,foto9,foto10"></div>
+      <div class="ec-fog"></div><div class="ec-grain"></div>
+      <div class="ec-ttl" id="ecTtl"><div class="eyebrow" style="color:var(--gold-soft)">Momentos</div><h3 class="ec-oro">Del camino que nos trajo aquí</h3></div>
     </div>
-    <!-- PENDIENTE: fotos del cliente (las actuales son placeholder de la plantilla) -->
-    <div class="wheel-scene" id="wheel-scene">
-      <div class="wheel-ring" id="wheel-ring">
-        <div class="wheel-card"><img src="foto1.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto2.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto3.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto4.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto5.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto6.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto7.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto8.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto9.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto10.jpg" alt="Eduardo y Cinthya" loading="lazy"></div>
-      </div>
-    </div>
-    <p class="gal-hint">Arrastra para girar</p>
   </section>
 
-  <!-- DIVIDER: surface → bg -->
-  <div class="seam" style="--from:var(--surface);--to:var(--bg)" aria-hidden="true"></div>
+  <!-- DIVIDER: galería → bg -->
+  <div class="seam" style="--from:#2A0C12;--to:var(--bg)" aria-hidden="true"></div>
 
   <!-- CÓDIGO DE VESTIMENTA -->
   <section class="section-bg parking dress" id="vestimenta">
@@ -2674,7 +2673,6 @@ const lChars = splitToChars(document.querySelector('.hero-name-l'));
 
 // ------ LAUNCH INVITATION â€" se dispara al terminar el sobre ------
 function launchInvitation(){
-  setTimeout(function(){ var h=document.querySelector('.hero'); if(h) h.classList.add('lamp-on'); }, prefersReduced ? 0 : 350);
   const heroIn = gsap.timeline({defaults:{ease:'power4.out'},delay:.25});
   heroIn.fromTo('.hero-ornament-top',{opacity:0,y:-20,scale:.9},{opacity:.85,y:0,scale:1,duration:1.2})
     .fromTo('.hero-eyebrow',{opacity:0,y:14},{opacity:1,y:0,duration:1},'-=.7')
@@ -2894,9 +2892,6 @@ gsap.fromTo('.fam-card',{opacity:0,y:28},{opacity:1,y:0,duration:.95,stagger:.12
 gsap.fromTo('.gifts-nota',{opacity:0,x:-18},{opacity:1,x:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.gifts-nota',start:'top 88%'}});
 
 // ------ GALERÍA — RUEDA 3D (arrastre + inercia) ------
-gsap.fromTo('.gallery-head > *',{opacity:0,y:18},{opacity:1,y:0,duration:1,stagger:.1,scrollTrigger:{trigger:'.gallery-head',start:'top 80%'}});
-gsap.fromTo('.wheel-scene',{opacity:0,y:40},{opacity:1,y:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'.wheel-scene',start:'top 84%'}});
-gsap.fromTo('.gal-hint',{opacity:0},{opacity:.9,duration:1,scrollTrigger:{trigger:'.gal-hint',start:'top 92%'}});
 (function initWheel(){
   var cards = document.querySelectorAll('.wheel-card');
   var ring  = document.getElementById('wheel-ring');
@@ -3978,10 +3973,6 @@ gsap.fromTo('.estac .parking-inner > *',{opacity:0,y:18},{opacity:1,y:0,duration
     gsap.fromTo(l, {scaleX:0}, {scaleX:1, duration:1.1, ease:'power3.out', scrollTrigger:{trigger:l, start:'top 90%', once:true}});
   });
 
-  /* Galería: fotos reveladas con máscara + encabezado con parallax */
-  gsap.fromTo('.wheel-card img', {clipPath:'inset(50% 0% 50% 0%)'}, {clipPath:'inset(0% 0% 0% 0%)', duration:1.1, stagger:.07, ease:'power3.inOut',
-    scrollTrigger:{trigger:'#wheel-scene', start:'top 85%', once:true}, onComplete:function(){ gsap.set('.wheel-card img', {clearProps:'clipPath'}); }});
-  gsap.fromTo('.gallery-head', {y:30}, {y:-30, ease:'none', scrollTrigger:{trigger:'.gallery', start:'top bottom', end:'bottom top', scrub:true}});
 })();
 </script>
 
@@ -4021,28 +4012,63 @@ gsap.fromTo('.estac .parking-inner > *',{opacity:0,y:18},{opacity:1,y:0,duration
   (function loop(t){ if(on && !document.hidden) draw(t / 1000); requestAnimationFrame(loop); })(0);
 })();
 
-/* ── Text Reveal: la bienvenida se enciende palabra por palabra al leer ── */
+
+/* ── Polvo de estrellas bajo los nombres ── */
 (function(){
-  var paras = document.querySelectorAll('#nos-casamos .nc-invite-body'); if(!paras.length) return;
-  var GOLD = /^(Dios|amor|amamos\.)$/;
-  var words = [];
-  paras.forEach(function(p){
-    var strong = p.classList.contains('nc-invite-strong');
-    var parts = p.textContent.trim().split(/\s+/);
-    p.setAttribute('aria-label', p.textContent.trim());
-    p.textContent = '';
-    parts.forEach(function(w, i){
-      var sp = document.createElement('span'); sp.className = 'tr-w' + (!strong && GOLD.test(w) ? ' gold' : '');
-      sp.setAttribute('aria-hidden', 'true'); sp.textContent = w; p.appendChild(sp);
-      if(i < parts.length - 1) p.appendChild(document.createTextNode(' '));
-      words.push(sp);
-    });
+  var cv = document.querySelector('.ec-dust'); if(!cv) return;
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), W, H, P = [], on = false;
+  function size(){ var r = cv.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr,0,0,dpr,0,0);
+    P = []; var n = Math.round(W * H / 230);
+    for(var i = 0; i < n; i++) P.push({x:Math.random()*W, y:Math.pow(Math.random(),1.6)*H, r:Math.random()*1.05+.2, ph:Math.random()*6.3, sp:.5+Math.random()*2.4,
+      vx:(Math.random()-.5)*.08, vy:-(.02+Math.random()*.07), gold:Math.random()<.35}); }
+  function f(t){ g.clearRect(0,0,W,H);
+    for(var i = 0; i < P.length; i++){ var p = P[i];
+      if(!RM){ p.x += p.vx; p.y += p.vy; if(p.y < -2){ p.y = H; p.x = Math.random()*W; } }
+      var a = .5 + .5*Math.sin(t/1000*p.sp + p.ph); a = a*a; g.globalAlpha = a; g.fillStyle = p.gold ? '#E8CC95' : '#FFF7E6';
+      g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.3); g.fill();
+      if(p.r > 1.05 && a > .75){ g.globalAlpha = (a-.75)*2.4; g.fillRect(p.x-3.2, p.y-.25, 6.4, .5); g.fillRect(p.x-.25, p.y-3.2, .5, 6.4); } }
+    if(on && !RM) requestAnimationFrame(f); }
+  size(); addEventListener('resize', size);
+  new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if(v && !on){ on = true; requestAnimationFrame(f); } else if(!v) on = false; }).observe(cv);
+})();
+
+/* ── Galería en diagonal premium ── */
+(function(){
+  var rig = document.getElementById('ecRig'), sec = document.querySelector('.ec-diag'), ttl = document.getElementById('ecTtl');
+  if(!rig || !sec) return;
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var IM = rig.dataset.fotos.split(','), rows = [], cards = [];
+  /* grano de película generado */
+  var gc = document.createElement('canvas'); gc.width = gc.height = 140; var gg = gc.getContext('2d'), im = gg.createImageData(140,140), d = im.data;
+  for(var i = 0; i < d.length; i += 4){ var n = Math.random()*255; d[i] = d[i+1] = d[i+2] = n; d[i+3] = 60; }
+  gg.putImageData(im,0,0); document.documentElement.style.setProperty('--ec-grain', 'url(' + gc.toDataURL() + ')');
+  [[0,'w'],[1,''],[2,'w']].forEach(function(cfg, r){
+    var rw = document.createElement('div'); rw.className = 'ec-rw ' + cfg[1];
+    for(var k = 0; k < 7; k++){
+      var c = document.createElement('div'); c.className = 'ec-c';
+      var img = document.createElement('img'); img.src = IM[(r*5 + k*3) % IM.length] + '.jpg'; img.alt = (r === 1 && k === 3) ? 'Eduardo y Cinthya' : ''; img.decoding = 'async';
+      c.appendChild(img); var dm = document.createElement('i'); dm.className = 'ec-dim'; c.appendChild(dm); rw.appendChild(c);
+      cards.push({c:c, r:r, k:k, dm:dm});
+    }
+    rig.appendChild(rw); rows.push(rw);
   });
-  function encender(q){ words.forEach(function(w, i){ w.classList.toggle('on', q * words.length > i + .3); }); }
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches || !window.ScrollTrigger){ encender(1); return; }
-  ScrollTrigger.create({ trigger: paras[0], endTrigger: paras[paras.length - 1], start: 'top 82%', end: 'bottom 55%',
-    onUpdate: function(self){ encender(self.progress); },
-    onLeave: function(){ encender(1); } });
+  function cl(x){ return Math.max(0, Math.min(1, x)); }
+  function ease(x){ return 1 - Math.pow(1 - x, 3); }
+  function prog(){ var r = sec.getBoundingClientRect(), h = r.height - innerHeight; return h > 0 ? cl(-r.top / h) : 1; }
+  var dP = RM ? 1 : 0, on = false;
+  function frame(t){
+    var dt = RM ? 1 : prog(); dP += (dt - dP) * .09; var q = ease(cl(dP / .78));
+    rig.style.transform = 'translate3d(0,calc(-50% + ' + (-60 + q*60).toFixed(1) + 'px),0) rotateX(' + (16*(1-q)).toFixed(2) + 'deg) rotateZ(' + (-14*(1-q)).toFixed(2) + 'deg) scale(' + (.78 + .22*q).toFixed(3) + ')';
+    rows.forEach(function(rw, i){ var dir = i % 2 ? 1 : -1; rw.style.transform = 'translate3d(' + (dir*(1-dP)*240 + (i % 2 ? -150 : -60)).toFixed(1) + 'px,0,0)'; });
+    cards.forEach(function(o){ var depth = o.r === 1 ? 0 : 1, dd = Math.abs(o.k - 3) / 3;
+      o.dm.style.opacity = ((depth*.45 + dd*.35) * (1 - q*.75)).toFixed(3);
+      if(!RM) o.c.style.setProperty('--sw', (140 - ((t/40 + o.k*90 + o.r*60) % 520)) + '%'); });
+    ttl.style.opacity = 1 - cl(dP / .25); ttl.style.transform = 'translateY(' + (-24 * cl(dP / .25)) + 'px)';
+    if(on) requestAnimationFrame(frame);
+  }
+  new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if(v && !on){ on = true; requestAnimationFrame(frame); } else if(!v) on = false; }, {rootMargin:'100px'}).observe(sec);
+  frame(0);
 })();
 </script>
 </body>
