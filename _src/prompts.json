@@ -1,0 +1,48 @@
+[
+ {
+  "archivo": "oleo/sobre.webp",
+  "tipo": "imagen",
+  "formato": "9:16 vertical, 1080x1920",
+  "transparente": false,
+  "referencias": [],
+  "prompt": "Vertical 9:16 image, 1080x1920. A closed luxury wedding envelope fills the entire frame edge to edge, seen perfectly from the front, flat, with no table and no background visible. Thick handmade ivory cotton paper (#FAF3EA) with soft fibers and a very thin antique-gold line along the edges of the triangular flap. The point of the flap sits slightly below the center of the frame. Exactly on that point, a large realistic burgundy wine wax seal (#5F1722) with irregular poured edges and glossy highlights, embossed with the initials \"E & C\" in an elegant classic serif, letters softly touched with antique gold. Across the upper third, a generous garland of painted roses in cream, peach, dusty pink and dark wine, with a few leaves, resting on the paper with a soft shadow. The lower third stays clean, empty paper. Visual style: 17th-century Flemish still-life oil painting, visible fine brushwork and delicate canvas grain, warm candlelight chiaroscuro, palette of deep burgundy wine (#5F1722), dusty rose, ivory (#FAF3EA) and antique gold (#C9A664), lush garden roses, dahlias and October fruit, museum quality, romantic and restrained. The only text is \"E & C\" on the seal. No people, no hands, no other letters, no watermark."
+ },
+ {
+  "archivo": "oleo/sobre.mp4",
+  "tipo": "video",
+  "formato": "9:16 vertical, 8 s, sin sonido",
+  "transparente": false,
+  "referencias": [
+   "oleo/sobre.webp"
+  ],
+  "prompt": "Animate the attached envelope image as an 8-second vertical 9:16 video. Start exactly on the attached image. Static locked camera, no zoom, no pan. Seconds 0 to 2: candlelight glides slowly over the burgundy wax seal with the initials \"E & C\" and the painted roses breathe very gently. Seconds 2 to 4: the wax seal lifts cleanly in one piece together with the flap. Seconds 4 to 6: the flap opens upward with realistic heavy paper movement, and an ivory card with a fine gold edge rises from inside; three or four rose petals float down slowly. Seconds 6 to 8: the frame darkens softly into a deep wine-brown painted background (#220C0E) and ends on that plain dark tone. Visual style: 17th-century Flemish still-life oil painting, visible fine brushwork and delicate canvas grain, warm candlelight chiaroscuro, palette of deep burgundy wine (#5F1722), dusty rose, ivory (#FAF3EA) and antique gold (#C9A664), lush garden roses, dahlias and October fruit, museum quality, romantic and restrained. The card is blank, with no writing. Keep the envelope design, colors and initials unchanged. No people, no hands, no new text, no sound."
+ },
+ {
+  "archivo": "oleo/portada.mp4",
+  "tipo": "video",
+  "formato": "9:16 vertical, 8 s en bucle, sin sonido",
+  "transparente": false,
+  "referencias": [
+   "oleo/portada.webp"
+  ],
+  "prompt": "Animate the attached flower painting as an 8-second vertical 9:16 seamless loop; the last frame must match the first frame exactly. Static locked camera, no zoom, no pan. The painted flowers sway almost imperceptibly, as if touched by a light breath of air; warm candlelight flickers softly over the roses from the left; one single petal comes loose and falls slowly, disappearing into the dark lower area before the loop ends. The lower third of the frame stays dark, empty and unchanged at all times. Keep every flower, its position, its color and the painted texture identical to the attached image. Visual style: 17th-century Flemish still-life oil painting, visible fine brushwork and delicate canvas grain, warm candlelight chiaroscuro, palette of deep burgundy wine (#5F1722), dusty rose, ivory (#FAF3EA) and antique gold (#C9A664), lush garden roses, dahlias and October fruit, museum quality, romantic and restrained. No people, no text, no insects, no new objects, no sound."
+ },
+ {
+  "archivo": "dress-dama.png",
+  "tipo": "imagen",
+  "formato": "2:3 vertical, 1024x1536",
+  "transparente": true,
+  "referencias": [],
+  "prompt": "Vertical 2:3 image, 1024x1536, on a fully transparent background (if transparency is not possible, a plain pure white background). A single full-length illustrated elegant female wedding guest, standing, seen from the front, centered, from head to shoes with small margins. Long formal floor-length gown in dusty rose silk with soft folds and modest neckline, small antique-gold clutch, hair gathered in a low bun. Face softly suggested in paint, without defined features, not resembling any real person. Visual style: 17th-century Flemish still-life oil painting, visible fine brushwork and delicate canvas grain, warm candlelight chiaroscuro, palette of deep burgundy wine (#5F1722), dusty rose, ivory (#FAF3EA) and antique gold (#C9A664), lush garden roses, dahlias and October fruit, museum quality, romantic and restrained. Only the figure: no scenery, no floor, no shadow, no frame, no flowers, no text."
+ },
+ {
+  "archivo": "dress-caballero.png",
+  "tipo": "imagen",
+  "formato": "2:3 vertical, 1024x1536",
+  "transparente": true,
+  "referencias": [
+   "dress-dama.png"
+  ],
+  "prompt": "Vertical 2:3 image, 1024x1536, on a fully transparent background (if transparency is not possible, a plain pure white background). A single full-length illustrated elegant male wedding guest, standing, seen from the front, centered, from head to shoes with small margins, painted at the same scale and in the same hand as the attached female figure. Dark charcoal formal suit, white shirt, burgundy wine tie, small ivory rose on the lapel, polished black shoes. Face softly suggested in paint, without defined features, not resembling any real person. Visual style: 17th-century Flemish still-life oil painting, visible fine brushwork and delicate canvas grain, warm candlelight chiaroscuro, palette of deep burgundy wine (#5F1722), dusty rose, ivory (#FAF3EA) and antique gold (#C9A664), lush garden roses, dahlias and October fruit, museum quality, romantic and restrained. Only the figure: no scenery, no floor, no shadow, no frame, no text."
+ }
+]

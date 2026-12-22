@@ -1,15 +1,1 @@
-{
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/album",
-      "destination": "https://panel-invitados.vercel.app/subir/boda-eduardo-y-cinthya",
-      "permanent": false
-    }
-  ]
-}
+{"redirects":[{"source":"/album","destination":"https://panel-invitados-qr.vercel.app/subir/eduardo-y-cinthya","permanent":false}],"rewrites":[{"source":"/((?!oleo/|assets/|_src/).*)","destination":"/index.html"}]}
